@@ -15,4 +15,5 @@ $ make
 $ sudo make install
 ```
 
+So far only tested on OS X and Ubuntu!
 If all went well, you should be able to run `asink version` to check the install.
