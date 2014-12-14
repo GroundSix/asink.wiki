@@ -2,4 +2,5 @@ Welcome to the Asink wiki!
 
 Use these links to find your way around:
 
+  - [Installing](https://github.com/GroundSix/asink/wiki/Installing)
   - [Basic Usage](https://github.com/GroundSix/asink/wiki/Basic-Usage)
