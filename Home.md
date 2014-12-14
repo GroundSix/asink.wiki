@@ -1,3 +1,5 @@
+![asink](https://raw.githubusercontent.com/GroundSix/asink/master/images/asink.png)
+
 Welcome to the Asink wiki!
 
 Use these links to find your way around:
