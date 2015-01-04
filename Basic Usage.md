@@ -76,6 +76,7 @@ case:
 | require  | The required command is ran first   |
 | group    | Groups are ran at the same time     |
 | dir      | The directory to be in when running |
+| env      | Sets any env vars you might need    |
 | remote   | The remote machine to run on        |
 
 ##### Command
@@ -130,9 +131,30 @@ This means that both of these commands will run concurrently. You can
 add groups to as many commands as you like. It plays well with `require`.
 
 ##### Dir
-This is where you can speicfy the directory for the command to be ran in.
+This is where you can specify the directory for the command to be ran in.
 It may be a relative one to where you are running asink from, or an absolute
 path.
+
+##### Env
+Env accepts a list of env keys and values you'd like to set, for example:
+
+```yaml
+---
+tasks:
+  echo-gopath:
+    # An array of env vars can be set here
+    # They are always set before the command
+    # is executed and are persistent until the
+    # program has finished executing all tasks
+    env:
+      - NAME=Harry
+
+    command: echo
+    args:
+      - "Gopath is set to: "
+      - $GOPATH
+      - "\nAlso, my name is $NAME"
+```
 
 ##### Remote
 The remote key allows you to specify a remote machine for the command
