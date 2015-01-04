@@ -1,6 +1,9 @@
 ### Development
 
-Asink the program, is a command line tool that has been built using the [Asink public Go API](https://github.com/GroundSix/asink/tree/master/asink). Asink is built up from tasks. Tasks in turn can be built up from just about anything that you can execute, a block of code, a command etc...
+Asink is build up from a collection of Go packages however its core
+functionality comes from [libasink](https://github.com/asink/libasink) which
+has a simple API that allows you to execute code and / or commands within
+your own Go programs concurrently, very easily.
 
 #### Commands
 Lets take a look at an example of a command being executed on its own:
@@ -9,7 +12,7 @@ Lets take a look at an example of a command being executed on its own:
 package main
 
 import (
-	"github.com/groundsix/asink/asink"
+	"github.com/asink/libasink"
 )
 
 func main() {
